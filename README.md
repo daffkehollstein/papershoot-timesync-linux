@@ -24,7 +24,7 @@ The tool auto-detects which USB mode the camera is in and syncs accordingly:
 
 ```bash
 # Download the script
-curl -O https://raw.githubusercontent.com/YOUR_REPO/papershoot_timesync.py
+curl -O https://raw.githubusercontent.com/daffkehollstein/papershoot_timesync.py
 
 # Make it executable
 chmod +x papershoot_timesync.py
